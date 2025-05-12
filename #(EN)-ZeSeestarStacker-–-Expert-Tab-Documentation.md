@@ -6,6 +6,9 @@ The Expert tab in ZeSeestarStacker is designed for users who wish to fine-tune o
 
 **⚠️ Warning:** Changing these parameters can affect stacking quality. The default values are safe and well-tested. Proceed with caution.
 
+                                            
+![image](https://github.com/user-attachments/assets/3ceb5c60-960b-41a0-9d20-e1697af8e66b)
+
 ---
 
 ## Available Parameters
@@ -72,3 +75,5 @@ The Expert tab in ZeSeestarStacker is designed for users who wish to fine-tune o
 ## Summary
 
 The Expert tab gives advanced control over image correction and combination steps. If used responsibly, it can help recover faint structures, fix difficult data, and polish your final stacked images. However, improper use may degrade results — adjust with care!
+
+
