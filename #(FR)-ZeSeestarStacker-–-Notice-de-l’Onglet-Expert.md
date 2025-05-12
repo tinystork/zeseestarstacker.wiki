@@ -5,6 +5,7 @@
 L’onglet Expert de ZeSeestarStacker est destiné aux utilisateurs souhaitant ajuster manuellement les paramètres du pipeline de traitement. Par défaut, tous les réglages sont optimisés pour offrir de bons résultats sans intervention, mais dans certains cas particuliers ou pour les utilisateurs avancés, des ajustements personnalisés peuvent s’avérer utiles.
 
 **⚠️ Avertissement :** Modifier ces paramètres peut affecter la qualité du traitement. Les valeurs par défaut sont sûres et largement testées. À utiliser avec prudence.
+![image](https://github.com/user-attachments/assets/4292dedb-64b0-4bb7-a68d-06b183a984ea)
 
 ---
 
